@@ -14,7 +14,7 @@ static.map tells you the memory locations of symbols in main.dol. (STATIC MEMORY
 foresta.map tells you the memory locations of symbols in foresta.rel. (dynamic memory)
 
 foresta.map-> m_bg_tex = main textures for outside
-
+ wls_1_v = player model
 
 
 
