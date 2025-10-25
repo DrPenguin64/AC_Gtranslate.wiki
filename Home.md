@@ -21,4 +21,5 @@ foresta.map-> m_bg_tex = main textures for outside
 `  000810a0 000008 000810a0  4 furniture_tex_data58 	m_submenu_ovl.o `
   `000810a8 000008 000810a8  4 haniwa_tex_data59 	m_submenu_ovl.o `
   `000810b0 000008 000810b0  4 fossil_tex_data60 	m_submenu_ovl.o `
+00131ec0 000080 00131ec0 32 boy_1_horn_tex_txt 	dataobject.obj 
   
